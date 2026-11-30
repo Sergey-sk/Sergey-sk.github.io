@@ -1,0 +1,106 @@
+.footer {
+    width: 100%;
+    border-top: 1px solid rgba(156, 163, 175, 0.2);
+    background-color: rgba(255, 255, 255, 0.01);
+    margin-top: 80px;
+    padding: 40px 20px 20px;
+}
+
+.footer__container {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+}
+
+.footer__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.footer__block {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer__title {
+    font-family: var(--font-main);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 0 0 15px 0;
+}
+
+.footer__institution {
+    font-family: var(--font-main);
+    font-size: 16px;
+    color: var(--text-main);
+    margin: 0 0 8px 0;
+}
+
+.footer__specialty {
+    font-family: var(--font-code);
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin: 0 0 12px 0;
+}
+
+.footer__year {
+    width: fit-content;
+    display: inline-block;
+    font-family: var(--font-code);
+    font-size: 12px;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+.footer__contacts-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    font-family: var(--font-code);
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.footer__contacts-list li {
+    margin-bottom: 10px;
+}
+
+.footer__label {
+    color: var(--text-main);
+}
+
+.footer__link {
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--text-secondary);
+    transition: color .2s, border-color .2s;
+}
+
+.footer__link:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.footer__bottom {
+    border-top: 1px solid rgba(156, 163, 175, 0.1);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer__copyright {
+    font-family: var(--font-code);
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .footer__grid{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}

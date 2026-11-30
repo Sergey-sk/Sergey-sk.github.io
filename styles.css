@@ -1,0 +1,47 @@
+@import url("styles/header.css");
+@import url("styles/hero.css");
+@import url("styles/skills.css");
+@import url("styles/projects.css");
+@import url("styles/footer.css");
+
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url('fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 800;
+    font-style: normal;
+}
+
+:root {
+    --font-main: 'Inter', sans-serif;
+    --font-code: 'JetBrains Mono', monospace;
+
+    --bg-color: #0F0F12;
+    --text-main: #F3F4F6;
+    --text-secondary: #9CA3AF;
+    --accent: #512BD4;
+    --accent-hover: #411fAB;
+}
+
+* {
+    box-sizing: border-box; 
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+}
+
+.main {
+    width: 100%;
+    padding: 10px;
+}
