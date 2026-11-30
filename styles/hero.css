@@ -33,6 +33,9 @@
 }
 
 .hero__resume-btn {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
     background-color: var(--accent);
     color: var(--text-main);
     border: 1px solid black;
@@ -47,6 +50,9 @@
 }
 
 .hero__contact-btn {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
     background-color: transparent;
     color: var(--text-main);
     border: 1px solid var(--accent);
